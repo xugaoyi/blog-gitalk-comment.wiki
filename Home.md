@@ -1,18 +1,19 @@
-**以下相关PDF资源可与我 [联系购买](https://xugaoyi.com/about/#%E8%81%94%E7%B3%BB)。** [前往清单](#6.清单)
+
+**以下相关PDF资源可与我 [联系购买](https://xugaoyi.com/about/#%E8%81%94%E7%B3%BB)。** [前往清单](#6清单)
 
 目录：
 
-[1.体系化学习JavaScript](#1.体系化学习JavaScript)
+[1.体系化学习JavaScript](#1体系化学习JavaScript)
 
-[2.深入JavaScript语言细节](#2.深入JavaScript语言细节)
+[2.深入JavaScript语言细节](#2深入JavaScript语言细节)
 
-[3.HTML和CSS开发实践](#3.HTML和CSS开发实践)
+[3.HTML和CSS开发实践](#3HTML和CSS开发实践)
 
-[4.前端横向扩展](#4.前端横向扩展)
+[4.前端横向扩展](#4前端横向扩展)
 
-[5.略微过时经典书目](#5.略微过时经典书目)
+[5.略微过时经典书目](#5略微过时经典书目)
 
-[6.清单](#6.清单)
+[6.清单](#6清单)
 
 
 
@@ -30,13 +31,13 @@
       <td align="center" valign="middle">
           <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201025193127.jpg"></br>
           <p>
-          <a href="#6.清单" rel="nofollow">《JavaScript高级程序设计（第4版）》(红宝书) -2020出版 - 5.90</a>
+          <a href="#6清单" rel="nofollow">《JavaScript高级程序设计（第4版）》(红宝书) -2020出版 - 5.90</a>
           </p>
       </td>
       <td align="center" valign="middle">
           <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201025193626.jpg"></br>
           <p>
-              <a href="#6.清单" rel="nofollow">《JavaScript高级程序设计（第3版）》- 2.90</a>
+              <a href="#6清单" rel="nofollow">《JavaScript高级程序设计（第3版）》- 2.90</a>
           </p>
       </td>
     </tr>
@@ -87,7 +88,7 @@ https://wangdoc.com/es6/
       <td align="center" valign="middle">
           <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201025193923.jpg"></br>
           <p>
-             <a href="#6.清单" rel="nofollow">《你不知道的JavaScript》上、中、下卷 - 5.90</a>
+             <a href="#6清单" rel="nofollow">《你不知道的JavaScript》上、中、下卷 - 5.90</a>
           </p>
       </td>
     </tr>
@@ -127,24 +128,24 @@ https://wangdoc.com/es6/
       <td align="center" valign="middle">
           <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201031201012.jpg"></br>
           <p>
-              <a href="#6.清单" rel="nofollow">《CSS揭秘》 - 2.90</a>
+              <a href="#6清单" rel="nofollow">《CSS揭秘》 - 2.90</a>
           </p>
      </td>
       <td align="center" valign="middle">
           <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201031201358.jpg"></br>
           <p>
-            <a href="#6.清单" rel="nofollow">《细说HTML5高级API》- 2.90</a>
+            <a href="#6清单" rel="nofollow">《细说HTML5高级API》- 2.90</a>
           </p>
       </td>
       <td align="center" valign="middle">
           <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201031201047.jpg"></br>
           <p>
-              <a href="#6.清单" rel="nofollow">《高性能响应式Web开发实战》- 2.90</a>
+              <a href="#6清单" rel="nofollow">《高性能响应式Web开发实战》- 2.90</a>
           </p>
       </td><td align="center" valign="middle">
           <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201031201531.jpg"></br>
           <p>
-              <a href="#6.清单" rel="nofollow">《响应式Web设计 HTML5和CSS3实战 (第2版)》- 2.90</a>
+              <a href="#6清单" rel="nofollow">《响应式Web设计 HTML5和CSS3实战 (第2版)》- 2.90</a>
           </p>
       </td>
     </tr>
@@ -165,25 +166,25 @@ https://wangdoc.com/es6/
       <td align="center" valign="middle">
           <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201031201727.jpg"></br>
           <p>
-              <a href="#6.清单" rel="nofollow">《JavaScript忍者秘籍 (第2版)》 - 2.90</a>
+              <a href="#6清单" rel="nofollow">《JavaScript忍者秘籍 (第2版)》 - 2.90</a>
           </p>
       </td>
       <td align="center" valign="middle">
           <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201031201848.png"></br>
           <p>
-              <a href="#6.清单" rel="nofollow">《JavaScript设计模式与开发实践》- 2.90</a>
+              <a href="#6清单" rel="nofollow">《JavaScript设计模式与开发实践》- 2.90</a>
           </p>
       </td>
       <td align="center" valign="middle">
           <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201031202049.jpg"></br>
           <p>
-              <a href="#6.清单" rel="nofollow">《Web性能权威指南》 - 2.90</a>
+              <a href="#6清单" rel="nofollow">《Web性能权威指南》 - 2.90</a>
           </p>
       </td>
       <td align="center" valign="middle">
           <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201031202209.jpg"></br>
           <p>
-             <a href="#6.清单" rel="nofollow">《JavaScript面向对象编程指南》- 2.90</a>
+             <a href="#6清单" rel="nofollow">《JavaScript面向对象编程指南》- 2.90</a>
           </p>
       </td>
 </tr><tr></tr>
@@ -191,25 +192,25 @@ https://wangdoc.com/es6/
       <td align="center" valign="middle">
           <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201031202408.jpg"></br>
           <p>
-              <a href="#6.清单" rel="nofollow">《前端工程化：体系设计与实践》 - 2.90</a>
+              <a href="#6清单" rel="nofollow">《前端工程化：体系设计与实践》 - 2.90</a>
           </p>
       </td>
 	 <td align="center" valign="middle">
           <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201025201525.jpg"></br>
           <p>
-             <a href="#6.清单" rel="nofollow">《漫画算法：小灰的算法之旅》- 2.90</a>
+             <a href="#6清单" rel="nofollow">《漫画算法：小灰的算法之旅》- 2.90</a>
           </p>
       </td>
       <td align="center" valign="middle">
           <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201025200711.jpg"></br>
           <p>
-              <a href="#6.清单" rel="nofollow">《算法图解》- 2.90</a>
+              <a href="#6清单" rel="nofollow">《算法图解》- 2.90</a>
           </p>
       </td>
 	<td align="center" valign="middle">
           <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201025200441.jpg"></br>
           <p>
-              <a href="#6.清单" rel="nofollow">《图解HTTP》 - 2.90</a>
+              <a href="#6清单" rel="nofollow">《图解HTTP》 - 2.90</a>
           </p>
       </td>
 </tr>
@@ -240,13 +241,13 @@ https://wangdoc.com/es6/
       <td align="center" valign="middle">
           <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201025195452.jpg"></br>
           <p>
-              <a href="#6.清单" rel="nofollow">《JavaScript权威指南 (第6版)》- 2.90</a>
+              <a href="#6清单" rel="nofollow">《JavaScript权威指南 (第6版)》- 2.90</a>
           </p>
       </td>
       <td align="center" valign="middle">
           <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201025194522.jpg"></br>
           <p>
-              <a href="#6.清单" rel="nofollow">《数据结构与算法JavaScript描述》- 2.90</a>
+              <a href="#6清单" rel="nofollow">《数据结构与算法JavaScript描述》- 2.90</a>
           </p>
       </td>
     </tr>
