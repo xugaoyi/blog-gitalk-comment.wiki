@@ -50,31 +50,21 @@
 
 除了书籍之外，以下这几个JS教程、文档也很推荐：
 
-#### 现代JavaScript教程（在线）
-
-[zh.javascript.info/](https://zh.javascript.info/)
+#### [现代JavaScript教程（在线）](https://zh.javascript.info/)
 
 《现代JavaScript教程》以**最新的 JavaScript 标准为基准**。实时性做的非常棒，从入门，提升和进阶三个方向讲解，并且还配有习题和解析，配合红宝书学习体验更佳，也可把它当做工具书来查询用。
 
 
 
-#### MDN (在线)
-
-https://developer.mozilla.org/zh-CN/docs/Web
+#### [MDN (在线)]https://developer.mozilla.org/zh-CN/docs/Web
 
 Web技术的**权威文档**。几乎所有Web相关代码(html/css/js)及教程都可以在这里找到。很适合当做工具书来查询用。
 
 
 
-#### 阮一峰老师的《JavaScript 教程》和《ES6 教程》 (在线)
-
-https://wangdoc.com/javascript/
-
-https://wangdoc.com/es6/
+#### 阮一峰老师的[《JavaScript 教程》](https://wangdoc.com/javascript/)和[《ES6 教程》](https://wangdoc.com/es6/) (在线)
 
 阮老师写的东西都非常**通俗易懂**。从最简单的讲起，循序渐进、由浅入深，力求清晰易懂。所有章节都带有大量的代码实例，便于理解和模仿，可以用到实际项目中，即学即用，也适合当作日常使用的参考手册。
-
-
 
 
 
@@ -97,24 +87,17 @@ https://wangdoc.com/es6/
 
 深入JavaScript这本语言的设计细节，首先推荐小黄书系列《你不知道的JavaScript》。上册，深入了解原型链，this，闭包，词法作用域等。中册，关于异步编程和生成器的内容值得一读。下册，就是介绍了一点es6。
 
-#### JavaScript20周年（历史书）
-
-[cn.history.js.org/](https://cn.history.js.org/)
+#### [JavaScript20周年（历史书）](https://cn.history.js.org/)
 
 本书由 JavaScript 之父 Brendan Eich 与 ES6 规范首席作者 Allen Wirfs-Brock 联合编写，记录1995~2015共计 20 年的 JavaScript 演化经历。全书不仅讲解了大量语言技术细节层面的演进，更复盘了更高层面上规范制定与标准博弈中的历史成败，是一部讲述人类如何在商业与技术上的竞争合作中促进产业发展的故事。
 
-#### 标准文档ECMA
-
-[tc39.es/ecma262/](https://tc39.es/ecma262/)
+#### [标准文档ECMA](https://tc39.es/ecma262/)
 
 如果你足够大神，可以直接看标准文档。
 
-#### 标准组织TC39
-
-[github.com/tc39/propos…](https://github.com/tc39/proposals)
+#### [标准组织TC39](https://github.com/tc39/proposals)
 
 当你看完了那本《JavaScript20年后》，就会知道JavaScript语言的发展，现在是由一个叫tc39的组织在推进，大家可以去github围观各个提案。
-
 
 
 
@@ -225,9 +208,7 @@ https://wangdoc.com/es6/
 
 
 
-#### JavaScript迷你正则书 (免费)
-
-[github.com/qdlaoyao/js…](https://github.com/qdlaoyao/js-regex-mini-book)
+#### [JavaScript迷你正则书 (免费)](https://github.com/qdlaoyao/js-regex-mini-book)
 
 
 
