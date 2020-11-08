@@ -32,13 +32,13 @@
       <td align="center" valign="middle">
           <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201025193127.jpg"></br>
           <p>
-          <a href="#6清单" rel="nofollow">《JavaScript高级程序设计（第4版）》(红宝书) -2020出版 - 5.90</a>
+          <a href="#6清单" rel="nofollow">《JavaScript高级程序设计（第4版）》(红宝书) -2020出版</a>
           </p>
       </td>
       <td align="center" valign="middle">
           <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201025193626.jpg"></br>
           <p>
-              <a href="#6清单" rel="nofollow">《JavaScript高级程序设计（第3版）》- 2.90</a>
+              <a href="#6清单" rel="nofollow">《JavaScript高级程序设计（第3版）》</a>
           </p>
       </td>
     </tr>
@@ -79,7 +79,7 @@ Web技术的**权威文档**。几乎所有Web相关代码(html/css/js)及教程
       <td align="center" valign="middle">
           <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201025193923.jpg"></br>
           <p>
-             <a href="#6清单" rel="nofollow">《你不知道的JavaScript》上、中、下卷 - 5.90</a>
+             <a href="#6清单" rel="nofollow">《你不知道的JavaScript》上、中、下卷</a>
           </p>
       </td>
     </tr>
@@ -112,24 +112,24 @@ Web技术的**权威文档**。几乎所有Web相关代码(html/css/js)及教程
       <td align="center" valign="middle">
           <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201031201012.jpg"></br>
           <p>
-              <a href="#6清单" rel="nofollow">《CSS揭秘》 - 2.90</a>
+              <a href="#6清单" rel="nofollow">《CSS揭秘》</a>
           </p>
      </td>
       <td align="center" valign="middle">
           <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201031201358.jpg"></br>
           <p>
-            <a href="#6清单" rel="nofollow">《细说HTML5高级API》- 2.90</a>
+            <a href="#6清单" rel="nofollow">《细说HTML5高级API》</a>
           </p>
       </td>
       <td align="center" valign="middle">
           <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201031201047.jpg"></br>
           <p>
-              <a href="#6清单" rel="nofollow">《高性能响应式Web开发实战》- 2.90</a>
+              <a href="#6清单" rel="nofollow">《高性能响应式Web开发实战》</a>
           </p>
       </td><td align="center" valign="middle">
           <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201031201531.jpg"></br>
           <p>
-              <a href="#6清单" rel="nofollow">《响应式Web设计 HTML5和CSS3实战 (第2版)》- 2.90</a>
+              <a href="#6清单" rel="nofollow">《响应式Web设计 HTML5和CSS3实战 (第2版)》</a>
           </p>
       </td>
     </tr>
@@ -150,25 +150,25 @@ Web技术的**权威文档**。几乎所有Web相关代码(html/css/js)及教程
       <td align="center" valign="middle">
           <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201031201727.jpg"></br>
           <p>
-              <a href="#6清单" rel="nofollow">《JavaScript忍者秘籍 (第2版)》 - 2.90</a>
+              <a href="#6清单" rel="nofollow">《JavaScript忍者秘籍 (第2版)》</a>
           </p>
       </td>
       <td align="center" valign="middle">
           <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201031201848.png"></br>
           <p>
-              <a href="#6清单" rel="nofollow">《JavaScript设计模式与开发实践》- 2.90</a>
+              <a href="#6清单" rel="nofollow">《JavaScript设计模式与开发实践》</a>
           </p>
       </td>
       <td align="center" valign="middle">
           <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201031202049.jpg"></br>
           <p>
-              <a href="#6清单" rel="nofollow">《Web性能权威指南》 - 2.90</a>
+              <a href="#6清单" rel="nofollow">《Web性能权威指南》</a>
           </p>
       </td>
       <td align="center" valign="middle">
           <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201031202209.jpg"></br>
           <p>
-             <a href="#6清单" rel="nofollow">《JavaScript面向对象编程指南》- 2.90</a>
+             <a href="#6清单" rel="nofollow">《JavaScript面向对象编程指南》</a>
           </p>
       </td>
 </tr><tr></tr>
@@ -176,25 +176,25 @@ Web技术的**权威文档**。几乎所有Web相关代码(html/css/js)及教程
       <td align="center" valign="middle">
           <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201031202408.jpg"></br>
           <p>
-              <a href="#6清单" rel="nofollow">《前端工程化：体系设计与实践》 - 2.90</a>
+              <a href="#6清单" rel="nofollow">《前端工程化：体系设计与实践》</a>
           </p>
       </td>
 	 <td align="center" valign="middle">
           <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201025201525.jpg"></br>
           <p>
-             <a href="#6清单" rel="nofollow">《漫画算法：小灰的算法之旅》- 2.90</a>
+             <a href="#6清单" rel="nofollow">《漫画算法：小灰的算法之旅》</a>
           </p>
       </td>
       <td align="center" valign="middle">
           <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201025200711.jpg"></br>
           <p>
-              <a href="#6清单" rel="nofollow">《算法图解》- 2.90</a>
+              <a href="#6清单" rel="nofollow">《算法图解》</a>
           </p>
       </td>
 	<td align="center" valign="middle">
           <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201025200441.jpg"></br>
           <p>
-              <a href="#6清单" rel="nofollow">《图解HTTP》 - 2.90</a>
+              <a href="#6清单" rel="nofollow">《图解HTTP》</a>
           </p>
       </td>
 </tr>
@@ -223,13 +223,13 @@ Web技术的**权威文档**。几乎所有Web相关代码(html/css/js)及教程
       <td align="center" valign="middle">
           <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201025195452.jpg"></br>
           <p>
-              <a href="#6清单" rel="nofollow">《JavaScript权威指南 (第6版)》- 2.90</a>
+              <a href="#6清单" rel="nofollow">《JavaScript权威指南 (第6版)》</a>
           </p>
       </td>
       <td align="center" valign="middle">
           <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201025194522.jpg"></br>
           <p>
-              <a href="#6清单" rel="nofollow">《数据结构与算法JavaScript描述》- 2.90</a>
+              <a href="#6清单" rel="nofollow">《数据结构与算法JavaScript描述》</a>
           </p>
       </td>
     </tr>
