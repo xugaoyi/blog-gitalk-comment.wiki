@@ -1,4 +1,4 @@
-**以下相关PDF资源可与我 [联系购买](https://xugaoyi.com/about/#%E8%81%94%E7%B3%BB)。** **任意三本只需 9.9 ！！** → [前往清单](#6清单) 
+**以下相关PDF资源可 [扫码加微信](#7扫码) 购买。** **任意三本只需 9.9 ！！** → [前往清单](#6清单) 
 
 目录：
 
@@ -13,6 +13,8 @@
 [5.略微过时经典书目](#5略微过时经典书目)
 
 [6.清单](#6清单)
+
+[7.扫码](#7扫码)
 
 
 
@@ -244,7 +246,7 @@ Web技术的**权威文档**。几乎所有Web相关代码(html/css/js)及教程
 
 ## 6.清单
 
-以下PDF资源可与我 [联系购买](https://xugaoyi.com/about/#%E8%81%94%E7%B3%BB)，**任意三本只需 9.9 ！！**：
+以下PDF资源可 [扫码加微信](#7扫码) 购买，**任意三本只需 9.9 ！！**：
 
 01. [《JavaScript高级程序设计（第4版）》](https://pan.baidu.com/s/1OyLet_tOujcIIvJMcN4IkQ)
 02. [《JavaScript高级程序设计（第3版）》](https://pan.baidu.com/s/1bS-PQQ1ov55OImJFBjdqZg)
@@ -281,4 +283,12 @@ Web技术的**权威文档**。几乎所有Web相关代码(html/css/js)及教程
 [【16-17】2本打包](https://pan.baidu.com/s/1BqIRwnHY8vNMasYCaj_RYg) - `6.6`
 
 [🎉【全部共17本】打包-优惠！！](https://pan.baidu.com/s/1xRXFU5bCrO5HTGZWuPL3qw) - `46.66` ( ~~`56.61`~~ )
+
+
+
+## 7.扫码
+
+<img width="200px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201108110546.png">
+
+<p align="center">😉扫码添加，或搜索微信：xoxoxgy</p>
 
