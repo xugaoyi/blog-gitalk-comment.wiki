@@ -1,1 +1,1 @@
-Welcome to the blog-gitalk-comment wiki!
+[前端学习资源→](https://github.com/xugaoyi/blog-gitalk-comment/wiki/Front-end-Study)
