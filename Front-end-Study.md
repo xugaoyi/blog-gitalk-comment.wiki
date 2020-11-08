@@ -288,7 +288,7 @@ Web技术的**权威文档**。几乎所有Web相关代码(html/css/js)及教程
 
 ## 7.扫码
 
-<img width="200px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201108110546.png">
+<p align="center"><img width="200px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201108110546.png"></p>
 
 <p align="center">😉扫码添加，或搜索微信：xoxoxgy</p>
 
