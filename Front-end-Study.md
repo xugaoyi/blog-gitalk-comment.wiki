@@ -1,5 +1,4 @@
-
-**以下相关PDF资源可与我 [联系购买](https://xugaoyi.com/about/#%E8%81%94%E7%B3%BB)。** [前往清单](#6清单)
+**以下相关PDF资源可与我 [联系购买](https://xugaoyi.com/about/#%E8%81%94%E7%B3%BB)。** **任意三本只需 9.9 ！！** → [前往清单](#6清单) 
 
 目录：
 
@@ -245,40 +244,41 @@ Web技术的**权威文档**。几乎所有Web相关代码(html/css/js)及教程
 
 ## 6.清单
 
-以下PDF资源可与我 [联系购买](https://xugaoyi.com/about/#%E8%81%94%E7%B3%BB)，清单如下：
+以下PDF资源可与我 [联系购买](https://xugaoyi.com/about/#%E8%81%94%E7%B3%BB)，**任意三本只需 9.9 ！！**：
 
-01. [《JavaScript高级程序设计（第4版）》](https://pan.baidu.com/s/1OyLet_tOujcIIvJMcN4IkQ) - `5.90`
-02. [《JavaScript高级程序设计（第3版）》](https://pan.baidu.com/s/1bS-PQQ1ov55OImJFBjdqZg) - `2.90`
+01. [《JavaScript高级程序设计（第4版）》](https://pan.baidu.com/s/1OyLet_tOujcIIvJMcN4IkQ)
+02. [《JavaScript高级程序设计（第3版）》](https://pan.baidu.com/s/1bS-PQQ1ov55OImJFBjdqZg)
 
-03. [《你不知道的JavaScript (上、中、下卷)》](https://pan.baidu.com/s/1BXtPi1iVeffIxsb0a1j_Nw) - `5.90`
+03. [《你不知道的JavaScript (上、中、下卷)》](https://pan.baidu.com/s/1BXtPi1iVeffIxsb0a1j_Nw)
 
-04. [《CSS揭秘》](https://pan.baidu.com/s/1vijm_gukw3zWAKWeX750aw) - `2.90`
-05. [《细说HTML5高级API》](https://pan.baidu.com/s/1R4Zlaf8BGJ9PMwpYfnB_HQ) - `2.90`
-06. [《高性能响应式Web开发实战》](https://pan.baidu.com/s/1uq8k6mSc9TLIm5hvt_LNAQ) - `2.90`
-07. [《响应式Web设计 HTML5和CSS3实战 (第2版)》](https://pan.baidu.com/s/1imlY0bcaESKAPdH52uA4OA) - `2.90`
+04. [《CSS揭秘》](https://pan.baidu.com/s/1vijm_gukw3zWAKWeX750aw)
+05. [《细说HTML5高级API》](https://pan.baidu.com/s/1R4Zlaf8BGJ9PMwpYfnB_HQ)
+06. [《高性能响应式Web开发实战》](https://pan.baidu.com/s/1uq8k6mSc9TLIm5hvt_LNAQ)
+07. [《响应式Web设计 HTML5和CSS3实战 (第2版)》](https://pan.baidu.com/s/1imlY0bcaESKAPdH52uA4OA)
 
-08. [《JavaScript忍者秘籍 (第2版)》](https://pan.baidu.com/s/1FNnS7IkJ3apqVVgKmtu0EA) - `2.90`
-09. [《JavaScript设计模式与开发实践》](https://pan.baidu.com/s/1mOR1zZPznrlMa1t4sCk0NA) - `2.90`
-10. [《Web性能权威指南》](https://pan.baidu.com/s/1ooHe5FJ7b78YOERIuD1gIQ) - `2.90`
-11. [《JavaScript面向对象编程指南》](https://pan.baidu.com/s/1fmpbaiaq_FH5aCu5ocqe8A) - `2.90`
-12. [《前端工程化：体系设计与实践》](https://pan.baidu.com/s/1bNlIZNVr4IKEKbyigXUDJg) - `2.90`
-13. [《漫画算法：小灰的算法之旅》](https://pan.baidu.com/s/1d1dNS3wmO9VxGCsIobtEJw) - `2.90`
-14. [《算法图解》](https://pan.baidu.com/s/1Xe5tURMdZk5Kg8cRVqVdRA) - `2.90`
-15. [《图解HTTP》](https://pan.baidu.com/s/1OjThS_IejUoyru8RTXoEGw) - `2.90`
+08. [《JavaScript忍者秘籍 (第2版)》](https://pan.baidu.com/s/1FNnS7IkJ3apqVVgKmtu0EA)
+09. [《JavaScript设计模式与开发实践》](https://pan.baidu.com/s/1mOR1zZPznrlMa1t4sCk0NA)
+10. [《Web性能权威指南》](https://pan.baidu.com/s/1ooHe5FJ7b78YOERIuD1gIQ)
+11. [《JavaScript面向对象编程指南》](https://pan.baidu.com/s/1fmpbaiaq_FH5aCu5ocqe8A)
+12. [《前端工程化：体系设计与实践》](https://pan.baidu.com/s/1bNlIZNVr4IKEKbyigXUDJg)
+13. [《漫画算法：小灰的算法之旅》](https://pan.baidu.com/s/1d1dNS3wmO9VxGCsIobtEJw)
+14. [《算法图解》](https://pan.baidu.com/s/1Xe5tURMdZk5Kg8cRVqVdRA)
+15. [《图解HTTP》](https://pan.baidu.com/s/1OjThS_IejUoyru8RTXoEGw)
 
-16. [《JavaScript权威指南 (第6版)》](https://pan.baidu.com/s/1Toj3lw6KorNCtyp8GAYfig) - `2.90`
-17. [《数据结构与算法JavaScript描述》](https://pan.baidu.com/s/15cVujGADcZefvJrGUd1JoQ) - `2.90`
+16. [《JavaScript权威指南 (第6版)》](https://pan.baidu.com/s/1Toj3lw6KorNCtyp8GAYfig)
+17. [《数据结构与算法JavaScript描述》](https://pan.baidu.com/s/15cVujGADcZefvJrGUd1JoQ)
 
 </br>
 
-**打包**
+**可任意选，也可选择如下组合**
 
-[【01-03】打包下载](https://pan.baidu.com/s/1RjZfu-q58ahi3rtPqCNltA) - `14.70`
+[【01-03】3本打包](https://pan.baidu.com/s/1RjZfu-q58ahi3rtPqCNltA) - `9.9`
 
-[【04-07】打包下载](https://pan.baidu.com/s/1steyqb49KCkB9f4s69HdHg) - `11.60`
+[【04-07】4本打包](https://pan.baidu.com/s/1steyqb49KCkB9f4s69HdHg) - `13.3`
 
-[【08-15】打包下载](https://pan.baidu.com/s/1AWHYjjYnUdMwq5JI_Q60zw) - `23.20`
+[【08-15】8本打包](https://pan.baidu.com/s/1AWHYjjYnUdMwq5JI_Q60zw) - `26.6`
 
-[【16-17】打包下载](https://pan.baidu.com/s/1BqIRwnHY8vNMasYCaj_RYg) - `5.80`
+[【16-17】2本打包](https://pan.baidu.com/s/1BqIRwnHY8vNMasYCaj_RYg) - `6.6`
 
-[🎉【全部】打包下载-优惠！！](https://pan.baidu.com/s/1xRXFU5bCrO5HTGZWuPL3qw) - `46.66` ( ~~`55.30`~~ )
+[🎉【全部共17本】打包-优惠！！](https://pan.baidu.com/s/1xRXFU5bCrO5HTGZWuPL3qw) - `46.66` ( ~~`56.61`~~ )
+
