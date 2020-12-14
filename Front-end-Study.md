@@ -1,6 +1,140 @@
-**以下相关PDF资源可 [扫码加微信](#7扫码) 购买。** **任意三本只需 9.9 ！！** → [前往清单](#6清单) 
+**以下相关PDF资源可 [扫码加微信](#7扫码) 购买。每本只需 1.9 ！！ 清单：**
 
-目录：
+<table>
+  <tbody>
+    <tr>
+      <td align="center" valign="middle">
+          <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201025193127.jpg"></br>
+          <p>
+          <a href="https://pan.baidu.com/s/1OyLet_tOujcIIvJMcN4IkQ" rel="nofollow">《JavaScript高级程序设计（第4版）》(红宝书) -2020出版</a>
+          </p>
+      </td>
+      <td align="center" valign="middle">
+          <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201025193626.jpg"></br>
+          <p>
+              <a href="https://pan.baidu.com/s/1bS-PQQ1ov55OImJFBjdqZg" rel="nofollow">《JavaScript高级程序设计（第3版）》</a>
+          </p>
+      </td>
+      <td align="center" valign="middle">
+          <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201025193923.jpg"></br>
+          <p>
+             <a href="https://pan.baidu.com/s/1BXtPi1iVeffIxsb0a1j_Nw" rel="nofollow">《你不知道的JavaScript》上、中、下卷</a>
+          </p>
+      </td>
+      <td align="center" valign="middle">
+          <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201031201012.jpg"></br>
+          <p>
+              <a href="https://pan.baidu.com/s/1vijm_gukw3zWAKWeX750aw" rel="nofollow">《CSS揭秘》</a>
+          </p>
+     </td>
+    </tr><tr></tr>
+    <tr>
+      <td align="center" valign="middle">
+          <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201031201358.jpg"></br>
+          <p>
+            <a href="https://pan.baidu.com/s/1R4Zlaf8BGJ9PMwpYfnB_HQ" rel="nofollow">《细说HTML5高级API》</a>
+          </p>
+      </td>
+      <td align="center" valign="middle">
+          <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201031201047.jpg"></br>
+          <p>
+              <a href="https://pan.baidu.com/s/1uq8k6mSc9TLIm5hvt_LNAQ" rel="nofollow">《高性能响应式Web开发实战》</a>
+          </p>
+      </td>
+      <td align="center" valign="middle">
+          <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201031201531.jpg"></br>
+          <p>
+              <a href="https://pan.baidu.com/s/1imlY0bcaESKAPdH52uA4OA" rel="nofollow">《响应式Web设计 HTML5和CSS3实战 (第2版)》</a>
+          </p>
+      </td>
+      <td align="center" valign="middle">
+          <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201031201727.jpg"></br>
+          <p>
+              <a href="https://pan.baidu.com/s/1FNnS7IkJ3apqVVgKmtu0EA" rel="nofollow">《JavaScript忍者秘籍 (第2版)》</a>
+          </p>
+      </td>
+    </tr><tr></tr>
+    <tr>
+      <td align="center" valign="middle">
+          <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201031201848.png"></br>
+          <p>
+              <a href="https://pan.baidu.com/s/1mOR1zZPznrlMa1t4sCk0NA" rel="nofollow">《JavaScript设计模式与开发实践》</a>
+          </p>
+      </td>
+      <td align="center" valign="middle">
+          <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201031202049.jpg"></br>
+          <p>
+              <a href="https://pan.baidu.com/s/1ooHe5FJ7b78YOERIuD1gIQ" rel="nofollow">《Web性能权威指南》</a>
+          </p>
+      </td>
+      <td align="center" valign="middle">
+          <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201031202209.jpg"></br>
+          <p>
+             <a href="https://pan.baidu.com/s/1fmpbaiaq_FH5aCu5ocqe8A" rel="nofollow">《JavaScript面向对象编程指南》</a>
+          </p>
+      </td>
+      <td align="center" valign="middle">
+          <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201031202408.jpg"></br>
+          <p>
+              <a href="https://pan.baidu.com/s/1bNlIZNVr4IKEKbyigXUDJg" rel="nofollow">《前端工程化：体系设计与实践》</a>
+          </p>
+      </td>
+</tr><tr></tr>
+<tr>
+	 <td align="center" valign="middle">
+          <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201025201525.jpg"></br>
+          <p>
+             <a href="https://pan.baidu.com/s/1d1dNS3wmO9VxGCsIobtEJw" rel="nofollow">《漫画算法：小灰的算法之旅》</a>
+          </p>
+      </td>
+      <td align="center" valign="middle">
+          <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201025200711.jpg"></br>
+          <p>
+              <a href="https://pan.baidu.com/s/1Xe5tURMdZk5Kg8cRVqVdRA" rel="nofollow">《算法图解》</a>
+          </p>
+      </td>
+	<td align="center" valign="middle">
+          <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201025200441.jpg"></br>
+          <p>
+              <a href="https://pan.baidu.com/s/1OjThS_IejUoyru8RTXoEGw" rel="nofollow">《图解HTTP》</a>
+          </p>
+      </td>
+      <td align="center" valign="middle">
+          <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201025194522.jpg"></br>
+          <p>
+              <a href="https://pan.baidu.com/s/15cVujGADcZefvJrGUd1JoQ" rel="nofollow">《数据结构与算法JavaScript描述》</a>
+          </p>
+      </td>
+</tr><tr></tr>
+<tr>
+      <td align="center" valign="middle">
+          <img width="150px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201025195452.jpg"></br>
+          <p>
+              <a href="https://pan.baidu.com/s/1Toj3lw6KorNCtyp8GAYfig" rel="nofollow">《JavaScript权威指南 (第6版)》</a>
+          </p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+### 打包下载
+
+[【01-03】3本打包](https://pan.baidu.com/s/1RjZfu-q58ahi3rtPqCNltA) 
+
+[【04-07】4本打包](https://pan.baidu.com/s/1steyqb49KCkB9f4s69HdHg) 
+
+[【08-15】8本打包](https://pan.baidu.com/s/1AWHYjjYnUdMwq5JI_Q60zw)
+
+[【16-17】2本打包](https://pan.baidu.com/s/1BqIRwnHY8vNMasYCaj_RYg)
+
+[🎉【全部共17本】打包-优惠！！](https://pan.baidu.com/s/1xRXFU5bCrO5HTGZWuPL3qw) - `26.66` ( ~~`32.3`~~ )
+
+
+
+
+
+
+文章目录：
 
 [1.体系化学习JavaScript](#1体系化学习JavaScript)
 
@@ -274,15 +408,15 @@ Web技术的**权威文档**。几乎所有Web相关代码(html/css/js)及教程
 
 **可任意选，也可选择如下组合**
 
-[【01-03】3本打包](https://pan.baidu.com/s/1RjZfu-q58ahi3rtPqCNltA) - `9.9`
+[【01-03】3本打包](https://pan.baidu.com/s/1RjZfu-q58ahi3rtPqCNltA) 
 
-[【04-07】4本打包](https://pan.baidu.com/s/1steyqb49KCkB9f4s69HdHg) - `13.3`
+[【04-07】4本打包](https://pan.baidu.com/s/1steyqb49KCkB9f4s69HdHg) 
 
-[【08-15】8本打包](https://pan.baidu.com/s/1AWHYjjYnUdMwq5JI_Q60zw) - `26.6`
+[【08-15】8本打包](https://pan.baidu.com/s/1AWHYjjYnUdMwq5JI_Q60zw)
 
-[【16-17】2本打包](https://pan.baidu.com/s/1BqIRwnHY8vNMasYCaj_RYg) - `6.6`
+[【16-17】2本打包](https://pan.baidu.com/s/1BqIRwnHY8vNMasYCaj_RYg)
 
-[🎉【全部共17本】打包-优惠！！](https://pan.baidu.com/s/1xRXFU5bCrO5HTGZWuPL3qw) - `46.66` ( ~~`56.61`~~ )
+[🎉【全部共17本】打包-优惠！！](https://pan.baidu.com/s/1xRXFU5bCrO5HTGZWuPL3qw) - `26.66` ( ~~`32.3`~~ )
 
 
 
@@ -291,4 +425,3 @@ Web技术的**权威文档**。几乎所有Web相关代码(html/css/js)及教程
 <p align="center"><img width="255px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201108223015.png"></p>
 
 <p align="center">😉扫码或搜索微信号添加：xoxoxgy</p>
-
