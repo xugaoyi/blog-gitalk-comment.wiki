@@ -1,4 +1,8 @@
-**以下相关PDF资源可 [扫码加微信](#7扫码) 购买。每本只需 1.9 ！！ 清单：**
+<!--**以下相关PDF资源可 [扫码加微信](#7扫码) 购买。每本只需 1.9 ！！ 清单：**-->
+
+
+
+### 《前端书目推荐》
 
 <table>
   <tbody>
@@ -117,6 +121,8 @@
   </tbody>
 </table>
 
+
+<!--
 ### 打包下载
 
 [【01-03】3本打包](https://pan.baidu.com/s/1RjZfu-q58ahi3rtPqCNltA) 
@@ -129,15 +135,9 @@
 
 [🎉【全部共17本】打包-优惠！！](https://pan.baidu.com/s/1xRXFU5bCrO5HTGZWuPL3qw) - `26.66` ( ~~`32.3`~~ )
 
+-->
 
 
-
-
-
-
-
-
-### 《前端书目推荐》
 
 目录：
 
@@ -411,6 +411,7 @@ Web技术的**权威文档**。几乎所有Web相关代码(html/css/js)及教程
 
 </br>
 
+<!--
 **可任意选，也可选择如下组合**
 
 [【01-03】3本打包](https://pan.baidu.com/s/1RjZfu-q58ahi3rtPqCNltA) 
@@ -422,11 +423,13 @@ Web技术的**权威文档**。几乎所有Web相关代码(html/css/js)及教程
 [【16-17】2本打包](https://pan.baidu.com/s/1BqIRwnHY8vNMasYCaj_RYg)
 
 [🎉【全部共17本】打包-优惠！！](https://pan.baidu.com/s/1xRXFU5bCrO5HTGZWuPL3qw) - `26.66` ( ~~`32.3`~~ )
-
+-->
 
 
 ## 7.扫码
 
-<p align="center"><img width="255px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201108223015.png"></p>
+<!--https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201108223015.png
+https://cdn.jsdelivr.net/gh/xugaoyi/image_store@master/blog/qrcode.zdqv9mlfc0g.jpg-->
+<p align="center"><img width="255px" src="https://cdn.jsdelivr.net/gh/xugaoyi/image_store@master/blog/qrcode.zdqv9mlfc0g.jpg"></p>
 
-<p align="center">😉扫码或搜索微信号添加：xoxoxgy</p>
+<p align="center">关注公众号[有趣研究社]，回复`前端学习`，即可获取。</p>
