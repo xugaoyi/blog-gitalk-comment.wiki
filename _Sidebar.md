@@ -1,3 +1,2 @@
-文中PDF资源可加微信购买
-![QRcode](https://cdn.jsdelivr.net/gh/xugaoyi/image_store/blog/20201108223015.png)
-<p align="center">😉微信号：xoxoxgy</p>
+![QRcode](https://cdn.jsdelivr.net/gh/xugaoyi/image_store@master/blog/qrcode.zdqv9mlfc0g.jpg)
+<p align="center">关注公众号[有趣研究社]，回复`前端学习`，即可获取。</p>
