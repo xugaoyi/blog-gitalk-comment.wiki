@@ -385,7 +385,7 @@ Web技术的**权威文档**。几乎所有Web相关代码(html/css/js)及教程
 
 ## 6.清单
 
-以下PDF资源可 [扫码加微信](#7扫码) 购买，**每本只需1.9 ！！**：
+<!--以下PDF资源可 [扫码加微信](#7扫码) 购买，**每本只需1.9 ！！**：-->
 
 01. [《JavaScript高级程序设计（第4版）》](https://pan.baidu.com/s/1OyLet_tOujcIIvJMcN4IkQ)
 02. [《JavaScript高级程序设计（第3版）》](https://pan.baidu.com/s/1bS-PQQ1ov55OImJFBjdqZg)
